@@ -1,0 +1,9 @@
+{
+  "type": "order.paid",
+  "timestamp": "2026-05-01T00:00:00Z",
+  "data": {
+    "id": "db3a6911-50f0-46ba-908b-b722f839ed41",
+    "product_id": "206c3861-f99f-414a-bd63-96df71259325",
+    "status": "paid"
+  }
+}

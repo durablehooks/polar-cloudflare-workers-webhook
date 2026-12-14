@@ -1,0 +1,17 @@
+{
+  "name": "polar-cloudflare-workers-webhook",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "standardwebhooks": "1.4.2"
+  },
+  "devDependencies": {
+    "durablehooks": "0.0.6",
+    "wrangler": "4.173.1"
+  },
+  "scripts": {
+    "start": "wrangler dev --local --ip 127.0.0.1",
+    "test": "node test.js"
+  }
+}
